@@ -12,7 +12,7 @@ e) Create customized Targets severs for Scanning
 
 f) Create Packages for Ansible
 
-g) Provide cutomized targets for Ansible Deployment
+g) Provide customized targets for Ansible Deployment
 
 h) Customized Splunk server installation
 
