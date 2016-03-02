@@ -21,3 +21,6 @@ go into the **tpl** folder and run:
 
 **./main_Installer.sh**
 
+***
+
+Remember, tpl scripts are cloud assisted. Technically you will need Internet connectivity for all the procedures needed.
