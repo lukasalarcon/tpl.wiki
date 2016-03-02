@@ -9,14 +9,15 @@ How to use the scripts
 
 In a Internet ready Fresh CentOS 7 server, please run the following commands:
 
-yum install github
+**yum install github**
 
 After running the gitbub package, just simply do:
 
-git clone https://github.com/lukasalarcon/tpl.git
+**git clone https://github.com/lukasalarcon/tpl.git**
 
 A new folder called tpl will be created.
 
 go into the tpl folder and run:
 
-./main_Installer.sh
+**./main_Installer.sh**
+
