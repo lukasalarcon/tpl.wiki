@@ -17,7 +17,7 @@ After running the gitbub package, just simply do:
 
 A new folder called tpl will be created.
 
-go into the tpl folder and run:
+go into the **tpl** folder and run:
 
 **./main_Installer.sh**
 
