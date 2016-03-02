@@ -2,7 +2,7 @@ Install Process will provide of several steps including:
 
 a) Downloading Packages from Cloud
 
-b) Installing TPL products and adicional packages
+b) Installing TPL products and addicional packages
 
 c) Install Apache and Mod SSL
 
