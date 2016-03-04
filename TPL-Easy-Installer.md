@@ -9,7 +9,7 @@ How to use the scripts
 
 In a Internet ready Fresh CentOS 7 server, please run the following commands:
 
-**yum install github**
+**yum install git**
 
 After running the gitbub package, just simply do:
 
