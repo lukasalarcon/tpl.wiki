@@ -11,6 +11,8 @@ In a Internet ready Fresh CentOS 7 server, please run the following commands:
 
 **yum install git**
 
+Answer **YES** to questions from git installing
+
 After running the gitbub package, just simply do:
 
 **git clone https://github.com/lukasalarcon/tpl.git**
