@@ -1,6 +1,6 @@
 Install Process will provide of several steps including:
 
-a) Downloading Packages from Cloud
+a) Checking Operating System
 
 b) Installing TPL products and addicional packages
 
