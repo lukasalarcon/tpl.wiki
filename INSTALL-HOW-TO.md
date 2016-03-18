@@ -3,8 +3,16 @@ Please, got a copy of rpm files and tgz files and add it to Linux folder ( any f
 Start the main installer
 
 
-Accept download packages:
+Accept ALL download packages:
 
-![](https://drive.google.com/file/d/0B-iAYRA4FNECYUg2cmNEZ1FERkU/view?usp=sharing)
+
+**Transaction Summary**
+**================================================================================**
+**Install  1 Package  (+73 Dependent packages)**
+**Upgrade             (  2 Dependent packages)**
+
+**Total size: 95 M**
+**Total download size: 70 M**
+**Is this ok [y/d/N]: y**
 
 
