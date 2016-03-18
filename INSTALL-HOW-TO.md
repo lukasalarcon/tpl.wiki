@@ -19,11 +19,17 @@ After accept all downloading packages. Please, insert certificate values that re
 
 
 _**Country Name (2 letter code) [XX]:CL**_
+
 _**State or Province Name (full name) []:Metropolitana**_
+
 _**Locality Name (eg, city) [Default City]:Santiago**_
+
 _**Organization Name (eg, company) [Default Company Ltd]:forcepoint**_
+
 _**Organizational Unit Name (eg, section) []:Cont**_
+
 _**Common Name (eg, your name or your server's hostname) []:tpl.mysecureexperience.org**_
+
 _**Email Address []:tpl@mysecurexperience.net**_
 
 
