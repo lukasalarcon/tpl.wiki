@@ -5,6 +5,6 @@ Start the main installer
 
 Accept download packages:
 
-![](https://www.dropbox.com/s/ho17hp7rt49ndgj/Step2.JPG?dl=0)
+![](https://www.dropbox.com/s/ho17hp7rt49ndgj/Step2.JPG)
 
 
